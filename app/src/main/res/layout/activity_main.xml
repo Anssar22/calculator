@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Поле ввода -->
+    <EditText
+        android:id="@+id/display"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:textSize="28sp"
+        android:inputType="numberDecimal"
+        android:hint="0" />
+
+    <!-- Кнопки -->
+    <GridLayout
+        android:id="@+id/buttonsGrid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:layout_marginTop="20dp">
+
+        <!-- 1 ряд -->
+        <Button android:text="7"/>
+        <Button android:text="8"/>
+        <Button android:text="9"/>
+        <Button android:text="/"/>
+
+        <!-- 2 ряд -->
+        <Button android:text="4"/>
+        <Button android:text="5"/>
+        <Button android:text="6"/>
+        <Button android:text="*"/>
+
+        <!-- 3 ряд -->
+        <Button android:text="1"/>
+        <Button android:text="2"/>
+        <Button android:text="3"/>
+        <Button android:text="-"/>
+
+        <!-- 4 ряд -->
+        <Button android:text="0"/>
+        <Button android:text="C"/>
+        <Button android:text="="/>
+        <Button android:text="+"/>
+
+    </GridLayout>
+
+</LinearLayout>
